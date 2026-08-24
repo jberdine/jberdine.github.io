@@ -7,13 +7,13 @@ Previously I worked for Meta/Facebook and Microsoft Research, focusing on static
 
 ## Software
 
-- [Smallfoot](http://www0.cs.ucl.ac.uk/staff/p.ohearn/smallfoot/): An automatic concurrent separation logic specification checking tool. Smallfoot was written in the early days of separation logic as a research field, and was the beginning of automating separation logic and separation logic theorem provers.
-
-- [SLAyer](https://github.com/microsoft/SLAyer): An automatic formal verification tool that uses separation logic to verify memory safety of C programs. SLAyer extended the techniques in Smallfoot to an automatic static analysis inferring invariants strong enough to prove memory safety properties, as well as to operate on production C code, and have sufficient precision and scalability to prove kernel drivers.
+- [SLEdge](https://github.com/facebook/infer/tree/12bcd738abd6d7ab08cf6c06664e5389eebcf15f/sledge): A static analysis system that refutes memory safety properties of LLVM bitcode. SLEdge was developed, and targets (post-optimization) LLVM bitcode, due to the need for significantly higher fidelity treatment of C++ code. SLEdge analyzes code using symbolic execution in separation logic, and handles control flow using techniques that are a hybrid of what one might expect from abstract interpretation and bounded model checking.
 
 - [Infer](https://github.com/facebook/infer): A tool to detect bugs in Java and C/C++/Objective-C code before it ships. Infer grew out of a line of development following Smallfoot and parallel to SLAyer, most crucially adding a bottom-up analysis capability using biabduction, and has continued to evolve since. My contributions were primarily related to supporting C++.
 
-- [SLEdge](https://github.com/facebook/infer/tree/12bcd738abd6d7ab08cf6c06664e5389eebcf15f/sledge): A static analysis system that refutes memory safety properties of LLVM bitcode. SLEdge was developed, and targets (post-optimization) LLVM bitcode, due to the need for significantly higher fidelity treatment of C++ code. SLEdge analyzes code using symbolic execution in separation logic, and handles control flow using techniques that are a hybrid of what one might expect from abstract interpretation and bounded model checking.
+- [SLAyer](https://github.com/microsoft/SLAyer): An automatic formal verification tool that uses separation logic to verify memory safety of C programs. SLAyer extended the techniques in Smallfoot to an automatic static analysis inferring invariants strong enough to prove memory safety properties, as well as to operate on production C code, and have sufficient precision and scalability to prove kernel drivers.
+
+- [Smallfoot](http://www0.cs.ucl.ac.uk/staff/p.ohearn/smallfoot/): An automatic concurrent separation logic specification checking tool. Smallfoot was written in the early days of separation logic as a research field, and was the beginning of automating separation logic and separation logic theorem provers.
 
 - [ocamlformat](https://github.com/ocaml-ppx/ocamlformat): Automatic formatter for OCaml code. I'm the original author of ocamlformat, which has been taken over by the community.
 
