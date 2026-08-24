@@ -18,6 +18,13 @@ Previously I worked for Meta/Facebook and Microsoft Research, focusing on static
 - [ocamlformat](https://github.com/ocaml-ppx/ocamlformat): Automatic formatter for OCaml code. I'm the original author of ocamlformat, which has been taken over by the community.
 
 
+## Select Talks
+
+- **Symbolic Execution with Separating Decision Diagrams**. O'Hearn Fest @ POPL 2024. ([pdf](talk/2024_ohearnfest.pdf))
+
+- **SLEdge: Bounded Model Checking in Separation Logic**. ADSL @ POPL 2020. ([pdf](talk/2020_adsl.pdf))
+
+
 ## Scientific Publications
 
 &emsp;&emsp;
