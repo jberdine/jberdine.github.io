@@ -1,7 +1,6 @@
 # Josh Berdine
 
-I work for SkipLabs, an early-stage startup company concentrated on reactive programming.
-
+I work on formal methods at Jane Street.
 Previously I worked for Meta/Facebook and Microsoft Research, focusing on static analysis and verification of software.
 
 
